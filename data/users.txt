@@ -1,0 +1,7 @@
+Student|student01|1234|Rahul
+Admin|admin01|admin123|Admin
+Student|student02|12345|Arjun
+Student|sesha sai teja|sesha123|sesha
+Student|sesha|sesha|sesha sai teja
+Student|123|123|123
+Student|sesh|sesh|seshasai

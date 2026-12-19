@@ -1,0 +1,6 @@
+101|1|Which language is platform independent?|Python|Java|C++|JavaScript|1|5
+9100|1|Which language is platform independent?|Python|Java|C++|C|1|5
+9100|2|Which collection allows duplicates?|HashSet|TreeSet|ArrayList|Set|2|5
+9100|3|Which keyword is used for inheritance?|extends|implements|static|final|0|10
+9100|4|Which method starts a Java program?|run()|start()|main()|init()|2|5
+9300|9300|Question 1: Which keyword is used to inherit a class in Java?|implements|extends|inherits|super|1|5
